@@ -14,10 +14,26 @@ from .explainability import (
     get_band_contributions,
     SHAPExplainer,
 )
+from .bias_audit import (
+    run_bias_audit,
+    BiasAuditor,
+    BiasReport,
+    RegionMetrics,
+    check_fairness_gate,
+    SUPPORTED_REGIONS,
+)
 
 __all__ = [
+    # Explainability
     "explain_prediction",
     "generate_shap_heatmap",
     "get_band_contributions",
     "SHAPExplainer",
+    # Bias Audit
+    "run_bias_audit",
+    "BiasAuditor",
+    "BiasReport",
+    "RegionMetrics",
+    "check_fairness_gate",
+    "SUPPORTED_REGIONS",
 ]
