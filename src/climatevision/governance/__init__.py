@@ -14,10 +14,18 @@ from .explainability import (
     get_band_contributions,
     SHAPExplainer,
 )
+from .audit_logger import (
+    AuditEntry,
+    AuditLogger,
+    log_prediction,
+)
 
 __all__ = [
     "explain_prediction",
     "generate_shap_heatmap",
     "get_band_contributions",
     "SHAPExplainer",
+    "AuditEntry",
+    "AuditLogger",
+    "log_prediction",
 ]
