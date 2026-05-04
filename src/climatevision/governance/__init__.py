@@ -14,10 +14,22 @@ from .explainability import (
     get_band_contributions,
     SHAPExplainer,
 )
+from .model_card import (
+    ModelCard,
+    build_model_card,
+    generate as generate_model_card,
+    render_markdown,
+    write_model_card,
+)
 
 __all__ = [
     "explain_prediction",
     "generate_shap_heatmap",
     "get_band_contributions",
     "SHAPExplainer",
+    "ModelCard",
+    "build_model_card",
+    "generate_model_card",
+    "render_markdown",
+    "write_model_card",
 ]
